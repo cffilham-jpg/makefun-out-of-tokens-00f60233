@@ -2,6 +2,7 @@
 
 import os
 
+# The missing final period is the item sold separately.
 LINE = "Token limit: period sold separately"
 
 output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
